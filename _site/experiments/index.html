@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Experiments | Sophia Gomez</title>
+        <link rel="stylesheet" href="/css/main.css">
+        <script src="/js/theme.js"></script>
+        <script src="/js/dog-panel.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+    <nav aria-label="Main">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/works/">Works</a></li>
+            <li><a href="/about/">About Me</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li id="theme-item" hidden><button type="button" id="theme-toggle">Theme</button></li>
+        </ul>
+    </nav>
+</header>
+
+
+        <main>
+            <h1>Experiments</h1>
+
+<p>Small demos I built while learning web development. They aren't part of the main portfolio.</p>
+
+<section>
+    <h2>Random dog Web Component</h2>
+    <p>A custom element that fetches a random photo from the <a href="https://dog.ceo/dog-api/">Dog CEO API</a>. It shows loading, success and error states, lets you retry a failed request, and remembers whether you prefer the compact or expanded view.</p>
+
+    <p class="dog-controls">
+        <button type="button" id="dog-mode-toggle" aria-controls="dog-panel" hidden>Switch to compact view</button>
+    </p>
+
+    <dog-panel id="dog-panel">
+        <div class="dog-fallback">
+            <p><strong>Enable JavaScript to load live dog photos for this widget.</strong> Until then, here's Laika, my border collie.</p>
+            <img src="/images/laika.jpg" alt="Laika, my black-and-white border collie, looking up at the camera with her tongue out.">
+        </div>
+    </dog-panel>
+</section>
+
+        </main>
+
+        <footer>
+    <p>Made by Sophia Gomez &middot; <a href="/experiments/">Experiments</a></p>
+</footer>
+
+    </body>
+</html>

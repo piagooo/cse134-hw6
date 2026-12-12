@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Works | Sophia Gomez</title>
+        <meta name="description" content="Projects, research and internship work by Sophia Gomez.">
+        <link rel="stylesheet" href="/css/main.css">
+        <script src="/js/theme.js"></script>
+        <script src="/js/github-repos.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+    <nav aria-label="Main">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/works/" aria-current="page">Works</a></li>
+            <li><a href="/about/">About Me</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li id="theme-item" hidden><button type="button" id="theme-toggle">Theme</button></li>
+        </ul>
+    </nav>
+</header>
+
+
+        <main>
+            <h1>My Projects &amp; Work</h1>
+
+<ul class="project-list">
+    <li>
+        <h2><a href="/works/ersp-mudwatts/">ERSP &amp; Mudwatts</a></h2>
+        <p>Working in small groups in a lab to learn what research in Computer Science is like.</p>
+    </li>
+    <li>
+        <h2><a href="/works/virtual-space-internship/">Intern at Virtual Space LLC</a></h2>
+        <p>Helping build websites for a range of clients.</p>
+    </li>
+    <li>
+        <h2><a href="/works/portfolio-site/">This Portfolio Site</a></h2>
+        <p>A personal website I built from scratch over the quarter in CSE 134.</p>
+    </li>
+</ul>
+
+<section aria-labelledby="repos-heading">
+    <h2 id="repos-heading">More of my code on GitHub</h2>
+    <p>My most recently updated public repositories, pulled live from GitHub.</p>
+
+    <p class="repo-controls" id="repo-controls" hidden>
+        <label for="repo-limit">Repositories to show:</label>
+        <select id="repo-limit" aria-controls="github-repos">
+            <option value="3">3</option>
+            <option value="5">5</option>
+            <option value="10">10</option>
+        </select>
+    </p>
+
+    <github-repos id="github-repos" user="piagooo" limit="3">
+        <p><a href="https://github.com/piagooo">See all of my repositories on GitHub</a></p>
+    </github-repos>
+</section>
+
+        </main>
+
+        <footer>
+    <p>Made by Sophia Gomez &middot; <a href="/experiments/">Experiments</a></p>
+</footer>
+
+    </body>
+</html>
