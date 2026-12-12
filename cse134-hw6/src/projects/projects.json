@@ -1,0 +1,5 @@
+{
+    "layout": "layouts/project.html",
+    "tags": "projects",
+    "permalink": "/works/{{ page.fileSlug }}/"
+}

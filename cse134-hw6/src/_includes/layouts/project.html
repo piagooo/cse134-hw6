@@ -1,0 +1,17 @@
+---
+layout: layouts/base.html
+---
+<p><a href="/works/">&larr; All projects</a></p>
+
+<article class="project">
+    <h1>{{ title }}</h1>
+    <p class="project-summary">{{ summary }}</p>
+
+    {{ content | safe }}
+
+    {%- if repo %}
+    <p><a href="https://github.com/{{ repo }}">View the code on GitHub</a></p>
+    {%- endif %}
+</article>
+
+<p><a href="/works/">&larr; Back to all projects</a></p>

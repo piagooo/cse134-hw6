@@ -1,0 +1,35 @@
+---
+layout: layouts/base.html
+title: Works
+permalink: /works/
+description: Projects, research and internship work by Sophia Gomez.
+scripts: ["/js/github-repos.js"]
+---
+<h1>My Projects &amp; Work</h1>
+
+<ul class="project-list">
+    {%- for project in collections.projects | sort(false, false, "data.order") %}
+    <li>
+        <h2><a href="{{ project.url }}">{{ project.data.title }}</a></h2>
+        <p>{{ project.data.summary }}</p>
+    </li>
+    {%- endfor %}
+</ul>
+
+<section aria-labelledby="repos-heading">
+    <h2 id="repos-heading">More of my code on GitHub</h2>
+    <p>My most recently updated public repositories, pulled live from GitHub.</p>
+
+    <p class="repo-controls" id="repo-controls" hidden>
+        <label for="repo-limit">Repositories to show:</label>
+        <select id="repo-limit" aria-controls="github-repos">
+            <option value="3">3</option>
+            <option value="5">5</option>
+            <option value="10">10</option>
+        </select>
+    </p>
+
+    <github-repos id="github-repos" user="piagooo" limit="3">
+        <p><a href="https://github.com/piagooo">See all of my repositories on GitHub</a></p>
+    </github-repos>
+</section>

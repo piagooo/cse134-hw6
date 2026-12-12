@@ -1,0 +1,10 @@
+{
+    "title": "Sophia Gomez",
+    "author": "Sophia Gomez",
+    "nav": [
+        { "label": "Home", "url": "/" },
+        { "label": "Works", "url": "/works/" },
+        { "label": "About Me", "url": "/about/" },
+        { "label": "Contact", "url": "/contact/" }
+    ]
+}

@@ -1,0 +1,25 @@
+---
+layout: layouts/base.html
+title: Experiments
+permalink: /experiments/
+scripts: ["/js/dog-panel.js"]
+---
+<h1>Experiments</h1>
+
+<p>Small demos I built while learning web development. They aren't part of the main portfolio.</p>
+
+<section>
+    <h2>Random dog Web Component</h2>
+    <p>A custom element that fetches a random photo from the <a href="https://dog.ceo/dog-api/">Dog CEO API</a>. It shows loading, success and error states, lets you retry a failed request, and remembers whether you prefer the compact or expanded view.</p>
+
+    <p class="dog-controls">
+        <button type="button" id="dog-mode-toggle" aria-controls="dog-panel" hidden>Switch to compact view</button>
+    </p>
+
+    <dog-panel id="dog-panel">
+        <div class="dog-fallback">
+            <p><strong>Enable JavaScript to load live dog photos for this widget.</strong> Until then, here's Laika, my border collie.</p>
+            <img src="/images/laika.jpg" alt="Laika, my black-and-white border collie, looking up at the camera with her tongue out.">
+        </div>
+    </dog-panel>
+</section>
